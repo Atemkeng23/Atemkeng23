@@ -1,14 +1,33 @@
 # Hi, I'm Franck 👋
 
-Strong passion for technology and computer science. I work in the open on DevOps topics: CI/CD, containers, Kubernetes and infrastructure as code.
+Strong passion for technology and computer science. I work in the open on DevOps topics: CI/CD, containers, Kubernetes, infrastructure as code and observability.
 
 ## DevOps learning path
 
-Four projects built around one small FastAPI service, each one adding a layer:
+Six projects built around one small FastAPI service, each one adding a layer:
 
-| Project | What it shows |
+| # | Project | What it shows | Release |
+|---|---|---|---|
+| 1 | [task-api-cicd](https://github.com/Atemkeng23/task-api-cicd) | FastAPI app with tests and CI/CD pipelines (GitHub Actions and Azure DevOps) | |
+| 2 | [task-api-docker](https://github.com/Atemkeng23/task-api-docker) | Slim non-root image, Trivy scan, publication to GitHub Container Registry, Prometheus metrics, Jenkinsfile | v1.1.0 |
+| 3 | [task-api-kubernetes](https://github.com/Atemkeng23/task-api-kubernetes) | Kubernetes manifests and a Helm chart with probes, hardened security context and autoscaling | v1.0.0 |
+| 4 | [azure-infra-terraform](https://github.com/Atemkeng23/azure-infra-terraform) | Terraform modules, remote state, OIDC to Azure, plan and security scan in CI | v1.0.0 |
+| 5 | [kubernetes-observability](https://github.com/Atemkeng23/kubernetes-observability) | Prometheus, Grafana and Alertmanager: RED dashboard as code, alerts and SLOs validated in CI | v1.0.0 |
+| 6 | [jenkins-docker-setup](https://github.com/Atemkeng23/jenkins-docker-setup) | Local Jenkins lab with Docker Compose running the task-api pipeline | v1.0.0 |
+
+## Tools
+
+| Area | Tools |
 |---|---|
-| [task-api-cicd](https://github.com/Atemkeng23/task-api-cicd) | FastAPI app with tests and a GitHub Actions CI pipeline |
-| [task-api-docker](https://github.com/Atemkeng23/task-api-docker) | Slim Docker image, Trivy scan in CI, published to GitHub Container Registry |
-| [task-api-kubernetes](https://github.com/Atemkeng23/task-api-kubernetes) | Kubernetes manifests and a Helm chart with probes, hardened security context and autoscaling |
-| [azure-infra-terraform](https://github.com/Atemkeng23/azure-infra-terraform) | Modules, remote state, OIDC, plan and security scan in CI |
+| CI/CD | GitHub Actions, Jenkins, Azure DevOps |
+| Containers | Docker, Docker Compose, GitHub Container Registry, Trivy |
+| Kubernetes | kind, kubectl, Helm, HPA, Prometheus Operator |
+| Infrastructure as code | Terraform, Azure |
+| Observability | Prometheus, PromQL, Grafana, Alertmanager |
+| Languages | Python (FastAPI, pytest), Bash, PowerShell |
+
+## How I work
+
+- Every change goes through a branch, a pull request and a green CI before reaching `main`.
+- Versions are pinned: images to a tag or a digest, actions to a commit SHA.
+- No secret in Git: short-lived tokens, OIDC and secret stores.
