@@ -8,7 +8,7 @@ Six projects built around one small FastAPI service, each one adding a layer:
 
 | # | Project | What it shows | Release |
 |---|---|---|---|
-| 1 | [task-api-cicd](https://github.com/Atemkeng23/task-api-cicd) | FastAPI app with tests and CI/CD pipelines (GitHub Actions and Azure DevOps) | |
+| 1 | [task-api-cicd](https://github.com/Atemkeng23/task-api-cicd) | FastAPI app with tests and CI/CD pipelines (GitHub Actions and Azure DevOps) | v1.0.0 |
 | 2 | [task-api-docker](https://github.com/Atemkeng23/task-api-docker) | Slim non-root image, Trivy scan, publication to GitHub Container Registry, Prometheus metrics, Jenkinsfile | v1.1.0 |
 | 3 | [task-api-kubernetes](https://github.com/Atemkeng23/task-api-kubernetes) | Kubernetes manifests and a Helm chart with probes, hardened security context and autoscaling | v1.0.0 |
 | 4 | [azure-infra-terraform](https://github.com/Atemkeng23/azure-infra-terraform) | Terraform modules, remote state, OIDC to Azure, plan and security scan in CI | v1.0.0 |
