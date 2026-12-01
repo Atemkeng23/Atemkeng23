@@ -2,6 +2,17 @@
 
 Strong passion for technology and computer science. I work in the open on DevOps topics: CI/CD, containers, Kubernetes, infrastructure as code and observability.
 
+## Featured: DonorLink
+
+[**DonorLink**](https://github.com/Atemkeng23/donorlink) ties everything together on a real use case: blood donation centres that must never run out of O-. A FastAPI service with business rules (56-day donation interval, stock levels per blood type), delivered end to end:
+
+- CI with tests, Trivy, SBOM and a cosign-signed image on GHCR;
+- Helm chart with probes, autoscaling and NetworkPolicies;
+- AKS created with Terraform (Entra ID only, OIDC deploy identity, least privilege);
+- continuous delivery from GitHub Actions with a signature gate and automatic rollback;
+- Grafana dashboard and Prometheus alerts on blood stock, a runbook, and a Jenkins pipeline;
+- deployed on Azure, documented with screenshots and evidence, then destroyed.
+
 ## DevOps learning path
 
 Six projects built around one small FastAPI service, each one adding a layer:
