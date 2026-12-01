@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Franck 👋</h1>
+<h1 align="center">Hi, I'm Franck </h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=640&lines=DevOps+engineer+in+training;CI%2FCD+%C2%B7+Kubernetes+%C2%B7+Terraform+%C2%B7+Observability;From+commit+to+production+on+Azure+AKS;Every+change+through+a+PR+and+a+green+pipeline" alt="DevOps engineer in training. CI/CD, Kubernetes, Terraform, observability.">
@@ -65,7 +65,7 @@ Six projects built around one small FastAPI service, each one adding a layer. Th
 | Observability | Prometheus, PromQL, Grafana, Alertmanager |
 | Languages | Python (FastAPI, pytest), Bash, PowerShell |
 
-### 🧭 How I work
+###  How I work
 
 <img src="https://raw.githubusercontent.com/Atemkeng23/Atemkeng23/main/assets/divider.svg" width="100%" alt="">
 
@@ -82,7 +82,7 @@ Six projects built around one small FastAPI service, each one adding a layer. Th
 <img src="https://raw.githubusercontent.com/Atemkeng23/Atemkeng23/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only" alt="Snake eating my GitHub contribution graph" width="100%">
 <img src="https://raw.githubusercontent.com/Atemkeng23/Atemkeng23/output/github-contribution-grid-snake.svg#gh-light-mode-only" alt="Snake eating my GitHub contribution graph" width="100%">
 
-### ☕ Just for fun
+###  Just for fun
 
 <img src="https://raw.githubusercontent.com/Atemkeng23/Atemkeng23/main/assets/divider.svg" width="100%" alt="">
 
