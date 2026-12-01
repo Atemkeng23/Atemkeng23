@@ -55,6 +55,7 @@ Six projects built around one small FastAPI service, each one adding a layer. Th
   <img src="https://skillicons.dev/icons?i=python,fastapi,docker,kubernetes,terraform,azure,githubactions,jenkins,prometheus,grafana,postgres,linux,bash,git&perline=7&theme=light#gh-light-mode-only" alt="Python, FastAPI, Docker, Kubernetes, Terraform, Azure, GitHub Actions, Jenkins, Prometheus, Grafana, PostgreSQL, Linux, Bash, Git">
 </p>
 
+
 | Area | Tools |
 |---|---|
 | CI/CD | GitHub Actions, Jenkins, Azure DevOps |
