@@ -46,14 +46,12 @@ Six projects built around one small FastAPI service, each one adding a layer. Th
 | 5 | [kubernetes-observability](https://github.com/Atemkeng23/kubernetes-observability) | Prometheus, Grafana, Alertmanager: RED dashboard as code, alerts and SLOs | ![validate](https://github.com/Atemkeng23/kubernetes-observability/actions/workflows/validate.yml/badge.svg) | ![release](https://img.shields.io/github/v/release/Atemkeng23/kubernetes-observability?style=flat-square&label=) |
 | 6 | [jenkins-docker-setup](https://github.com/Atemkeng23/jenkins-docker-setup) | Local Jenkins lab with Docker Compose running the pipelines | Jenkins | ![release](https://img.shields.io/github/v/release/Atemkeng23/jenkins-docker-setup?style=flat-square&label=) |
 
-### 🛠️ Tools I use
+###  Tools I use
 
 <img src="https://raw.githubusercontent.com/Atemkeng23/Atemkeng23/main/assets/divider.svg" width="100%" alt="">
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,fastapi,docker,kubernetes,terraform,azure,githubactions,jenkins,prometheus,grafana,postgres,linux,bash,git&perline=7&theme=dark#gh-dark-mode-only" alt="Python, FastAPI, Docker, Kubernetes, Terraform, Azure, GitHub Actions, Jenkins, Prometheus, Grafana, PostgreSQL, Linux, Bash, Git">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,docker,kubernetes,terraform,azure,githubactions,jenkins,prometheus,grafana,postgres,linux,bash,git&perline=7&theme=light#gh-light-mode-only" alt="Python, FastAPI, Docker, Kubernetes, Terraform, Azure, GitHub Actions, Jenkins, Prometheus, Grafana, PostgreSQL, Linux, Bash, Git">
-</p>
 
 | Area | Tools |
 |---|---|
@@ -73,7 +71,7 @@ Six projects built around one small FastAPI service, each one adding a layer. Th
 - No secret in Git: short-lived tokens, OIDC and secret stores.
 - Cloud resources are created as code and destroyed after the demo.
 
-### 📊 Activity
+###  Activity
 
 <img src="https://raw.githubusercontent.com/Atemkeng23/Atemkeng23/main/assets/divider.svg" width="100%" alt="">
 
