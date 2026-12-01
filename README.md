@@ -13,7 +13,7 @@ Strong passion for technology and computer science. I work in the open on DevOps
 - Grafana dashboard and Prometheus alerts on blood stock, a runbook, and a Jenkins pipeline;
 - deployed on Azure, documented with screenshots and evidence, then destroyed.
 
-## DevOps learning path
+## DevOps Projet path
 
 Six projects built around one small FastAPI service, each one adding a layer:
 
