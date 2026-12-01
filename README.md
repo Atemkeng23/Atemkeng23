@@ -85,13 +85,6 @@ Six projects built around one small FastAPI service, each one adding a layer. Th
   <img alt="Snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/Atemkeng23/Atemkeng23/output/github-contribution-grid-snake.svg" width="100%">
 </picture>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Atemkeng23&theme=github-dark-blue&hide_border=true">
-    <img alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=Atemkeng23&hide_border=true">
-  </picture>
-</p>
-
 ### ☕ Just for fun
 
 <img src="https://raw.githubusercontent.com/Atemkeng23/Atemkeng23/main/assets/divider.svg" width="100%" alt="">
