@@ -51,10 +51,8 @@ Six projects built around one small FastAPI service, each one adding a layer. Th
 <img src="https://raw.githubusercontent.com/Atemkeng23/Atemkeng23/main/assets/divider.svg" width="100%" alt="">
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,fastapi,docker,kubernetes,terraform,azure,githubactions,jenkins,prometheus,grafana,postgres,linux,bash,git&perline=7&theme=dark">
-    <img src="https://skillicons.dev/icons?i=python,fastapi,docker,kubernetes,terraform,azure,githubactions,jenkins,prometheus,grafana,postgres,linux,bash,git&perline=7&theme=light" alt="Python, FastAPI, Docker, Kubernetes, Terraform, Azure, GitHub Actions, Jenkins, Prometheus, Grafana, PostgreSQL, Linux, Bash, Git">
-  </picture>
+  <img src="https://skillicons.dev/icons?i=python,fastapi,docker,kubernetes,terraform,azure,githubactions,jenkins,prometheus,grafana,postgres,linux,bash,git&perline=7&theme=dark#gh-dark-mode-only" alt="Python, FastAPI, Docker, Kubernetes, Terraform, Azure, GitHub Actions, Jenkins, Prometheus, Grafana, PostgreSQL, Linux, Bash, Git">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,docker,kubernetes,terraform,azure,githubactions,jenkins,prometheus,grafana,postgres,linux,bash,git&perline=7&theme=light#gh-light-mode-only" alt="Python, FastAPI, Docker, Kubernetes, Terraform, Azure, GitHub Actions, Jenkins, Prometheus, Grafana, PostgreSQL, Linux, Bash, Git">
 </p>
 
 | Area | Tools |
@@ -80,10 +78,8 @@ Six projects built around one small FastAPI service, each one adding a layer. Th
 <img src="https://raw.githubusercontent.com/Atemkeng23/Atemkeng23/main/assets/divider.svg" width="100%" alt="">
 
 <!-- Redrawn every day by .github/workflows/snake.yml -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Atemkeng23/Atemkeng23/output/github-contribution-grid-snake-dark.svg">
-  <img alt="Snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/Atemkeng23/Atemkeng23/output/github-contribution-grid-snake.svg" width="100%">
-</picture>
+<img src="https://raw.githubusercontent.com/Atemkeng23/Atemkeng23/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only" alt="Snake eating my GitHub contribution graph" width="100%">
+<img src="https://raw.githubusercontent.com/Atemkeng23/Atemkeng23/output/github-contribution-grid-snake.svg#gh-light-mode-only" alt="Snake eating my GitHub contribution graph" width="100%">
 
 ### ☕ Just for fun
 
