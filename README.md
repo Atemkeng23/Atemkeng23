@@ -12,7 +12,7 @@
 
 Strong passion for technology and computer science. I work in the open on DevOps topics: CI/CD, containers, Kubernetes, infrastructure as code and observability.
 
-### ⭐ Featured: DonorLink
+### Featured: DonorLink
 
 <img src="https://raw.githubusercontent.com/Atemkeng23/Atemkeng23/main/assets/divider.svg" width="100%" alt="">
 
