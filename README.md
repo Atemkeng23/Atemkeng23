@@ -24,14 +24,14 @@ Strong passion for technology and computer science. I work in the open on DevOps
 
 [**DonorLink**](https://github.com/Atemkeng23/donorlink) ties everything together on a real use case: blood donation centres that must never run out of O-. A FastAPI service with business rules (56-day donation interval, stock levels per blood type), delivered end to end:
 
-- 🧪 CI with tests, Trivy, SBOM and a cosign-signed image on GHCR
+- CI with tests, Trivy, SBOM and a cosign-signed image on GHCR
 - ⎈ Helm chart with probes, autoscaling and NetworkPolicies
-- ☁️ AKS created with Terraform (Entra ID only, OIDC deploy identity, least privilege)
-- 🚀 Continuous delivery from GitHub Actions with a signature gate and automatic rollback
-- 📈 Grafana dashboard and Prometheus alerts on blood stock, a runbook, and a Jenkins pipeline
-- 🧹 Deployed on Azure, documented with screenshots and evidence, then destroyed
+- AKS created with Terraform (Entra ID only, OIDC deploy identity, least privilege)
+- Continuous delivery from GitHub Actions with a signature gate and automatic rollback
+- Grafana dashboard and Prometheus alerts on blood stock, a runbook, and a Jenkins pipeline
+- Deployed on Azure, documented with screenshots and evidence, then destroyed
 
-### 🚀 DevOps project path
+### DevOps project path
 
 <img src="https://raw.githubusercontent.com/Atemkeng23/Atemkeng23/main/assets/divider.svg" width="100%" alt="">
 
