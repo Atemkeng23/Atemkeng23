@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Franck </h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=640&lines=DevOps+engineer+in+training;CI%2FCD+%C2%B7+Kubernetes+%C2%B7+Terraform+%C2%B7+Observability;From+commit+to+production+on+Azure+AKS;Every+change+through+a+PR+and+a+green+pipeline" alt="DevOps engineer. CI/CD, Kubernetes, Terraform, observability.">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=640&lines=DevOps+engineer;CI%2FCD+%C2%B7+Kubernetes+%C2%B7+Terraform+%C2%B7+Observability;From+commit+to+production+on+Azure+AKS;Every+change+through+a+PR+and+a+green+pipeline" alt="DevOps engineer. CI/CD, Kubernetes, Terraform, observability.">
 </p>
 
 <p align="center">
